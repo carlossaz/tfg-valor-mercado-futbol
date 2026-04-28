@@ -1,0 +1,19 @@
+# Entorno virtual
+tfg_env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos (si no quieres subirlos)
+data/
+*.csv
+*.xlsx
+
+# Archivos temporales
+*.zip
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
