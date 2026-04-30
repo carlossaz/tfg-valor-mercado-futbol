@@ -69,12 +69,12 @@ Ejemplos de jugadores detectados como infravalorados se incluyen en el análisis
 ```
 tfg/
 │
-├── memoria/           # Documento final del TFG
-├── src/               # Código fuente
-├── notebooks/         # Análisis exploratorio
-├── data/              # (no incluido)
+├── TFG.pdf           # Documento final del TFG
+├── scripts/          # Procesado y modelado de datos 
+├── figures/          # Visualizations and plots
 ├── README.md
 └── requirements.txt
+
 ```
 
 ---
